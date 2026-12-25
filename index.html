@@ -207,7 +207,8 @@ section{padding:110px 0}
 .mern span{font-size:13px;color:var(--muted)}
 
 /* skills */
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.skill .tags span{font-size:14px}
 .skill{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:26px}
 .skill h3{font-size:18px;margin-bottom:14px}
 .skill ul{list-style:none;margin:0;padding:0}
@@ -234,7 +235,8 @@ section{padding:110px 0}
 .contact .btn{background:#fff;color:#1A2350;border:0}
 .contact .btn.ghost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.5)}
 .contact .cta{justify-content:center}
-footer{padding:36px 0 48px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer{padding:36px 0 48px;color:var(--muted);font-size:15px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+footer .fname{font:700 18px "Sora",sans-serif;color:var(--ink)}
 footer a{color:var(--muted)}
 
 @media (max-width:960px){
@@ -460,14 +462,14 @@ footer a{color:var(--muted)}
       <div class="panel reveal">
         <span class="kicker">Web development</span>
         <h3>MERN stack</h3>
-        <p>Building full web apps end to end, from React front ends to Node and Express APIs on MongoDB.</p>
+        <p>Building full web apps end to end, from React front ends to Node and Express APIs on MongoDB and PostgreSQL, with Python services and Docker for deployment.</p>
         <div class="mern">
           <div><b>M</b><span>MongoDB</span></div>
           <div><b>E</b><span>Express</span></div>
           <div><b>R</b><span>React</span></div>
           <div><b>N</b><span>Node.js</span></div>
         </div>
-        <div class="tags"><span>REST APIs</span><span>Next.js</span><span>JavaScript</span></div>
+        <div class="tags"><span>PostgreSQL</span><span>Python</span><span>Docker</span><span>REST APIs</span><span>Next.js</span><span>JavaScript</span></div>
       </div>
     </div>
   </div>
@@ -477,11 +479,15 @@ footer a{color:var(--muted)}
   <div class="wrap">
     <div class="head reveal"><h2>Toolkit</h2><p>What I use to design, build and ship.</p></div>
     <div class="skills">
-      <div class="skill reveal"><h3>Mobile</h3><ul><li>Flutter and Dart</li><li>Android, Kotlin, Java</li><li>iOS, Swift</li><li>Play Store and App Store</li></ul></div>
-      <div class="skill reveal"><h3>Architecture</h3><ul><li>Clean Architecture</li><li>MVVM</li><li>Riverpod, Bloc, GetX</li><li>Dependency injection</li></ul></div>
-      <div class="skill reveal"><h3>AI and ML</h3><ul><li>Google Gemini API</li><li>Generative AI and LLMs</li><li>Deepgram speech-to-text</li><li>AI face recognition</li><li>Claude Code</li></ul></div>
-      <div class="skill reveal"><h3>Real-time</h3><ul><li>SIP and VoIP calling</li><li>WebRTC</li><li>Live GPS and maps</li><li>Real-time sync</li></ul></div>
-      <div class="skill reveal"><h3>Backend and data</h3><ul><li>MongoDB, Express, Node</li><li>Firebase, MySQL</li><li>FastAPI, PostgreSQL</li><li>REST APIs</li></ul></div>
+      <div class="skill reveal"><h3>Mobile</h3><div class="tags"><span>Flutter</span><span>Dart</span><span>Android (Kotlin, Java)</span><span>iOS (Swift)</span></div></div>
+      <div class="skill reveal"><h3>Mobile architecture</h3><div class="tags"><span>MVVM</span><span>Clean Architecture</span><span>Dependency Injection</span><span>GetX</span><span>Riverpod</span><span>Bloc</span><span>Animated Widgets</span></div></div>
+      <div class="skill reveal"><h3>App release and deployment</h3><div class="tags"><span>Google Play Console</span><span>App Store Connect</span><span>TestFlight</span><span>App signing</span><span>Release builds</span><span>Store listings</span></div></div>
+      <div class="skill reveal"><h3>AI and ML</h3><div class="tags"><span>Google Gemini API</span><span>LLM and generative AI</span><span>AI voice bots</span><span>Deepgram speech-to-text</span><span>AI face recognition</span><span>Claude Code</span></div></div>
+      <div class="skill reveal"><h3>Languages and frameworks</h3><div class="tags"><span>Dart</span><span>Java</span><span>Kotlin</span><span>Swift</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Express</span><span>FastAPI</span></div></div>
+      <div class="skill reveal"><h3>Databases</h3><div class="tags"><span>MongoDB</span><span>PostgreSQL</span><span>MySQL</span><span>Firebase</span><span>Redis</span></div></div>
+      <div class="skill reveal"><h3>VoIP and real-time</h3><div class="tags"><span>SIP</span><span>WebRTC (JsSIP)</span><span>RTPEngine</span><span>Server-Sent Events</span><span>Live GPS and maps</span></div></div>
+      <div class="skill reveal"><h3>DevOps and tools</h3><div class="tags"><span>Docker</span><span>AWS CDK</span><span>Android Studio</span><span>Xcode</span><span>VS Code</span></div></div>
+      <div class="skill reveal"><h3>Spoken languages</h3><div class="tags"><span>English</span><span>Tamil</span></div></div>
     </div>
   </div>
 </section>
@@ -513,7 +519,7 @@ footer a{color:var(--muted)}
   </div>
 </section>
 
-<footer class="wrap"><span>Vinoth S, Mobile Application Developer, Chennai</span><a href="tel:+919715918388">+91 97159 18388</a></footer>
+<footer class="wrap"><b class="fname">Vinoth S</b><span>Mobile Application Developer</span><a href="tel:+919715918388">+91 97159 18388</a></footer>
 
 <script>
 (function(){
